@@ -1,0 +1,7 @@
+{
+  "name": "Srishti Jitpure AI Customer Support Bot",
+  "description": "A real-time, voice-enabled AI customer support bot powered by the Gemini API. Users can speak to the bot and receive spoken responses, with a live transcript of the conversation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
